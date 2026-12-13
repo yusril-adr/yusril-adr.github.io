@@ -25,6 +25,7 @@ export interface PortfolioItem {
   image: PortfolioImage;
   url: string;
   aria_label: LanguageContent;
+  is_shown: boolean;
 }
 
 export interface NavbarConfig {

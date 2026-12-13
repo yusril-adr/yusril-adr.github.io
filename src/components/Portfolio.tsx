@@ -102,6 +102,7 @@ const Portfolio: React.FC = () => {
           id="portfolio-list"
         >
           {portfolioConfig.portfolios
+            .filter((portfolio) => portfolio.is_shown)
             .slice(0, CONFIG.PORTFOLIO.ITEMS)
             .map((portfolio, index) => (
               <PortfolioItem
