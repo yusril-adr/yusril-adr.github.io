@@ -28,7 +28,7 @@ const Portfolio: React.FC = () => {
         <picture className="portfolio-image md:inline-block w-full h-auto">
           <Image
             src={`/images/${portfolio.image.name}.png`}
-            alt={portfolio.name}
+            alt={`${portfolio.name} preview`}
             width={portfolio.image.size}
             height={portfolio.image.size}
             sizes={`(max-width: ${CONFIG.PORTFOLIO.IMAGES.SMALL}px) ${

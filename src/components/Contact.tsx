@@ -10,6 +10,7 @@ const Contact: React.FC = () => {
 
   return (
     <section className="flex justify-center py-8 text-gray-400 text-sm" id="contact">
+      <h2 className="sr-only">{contactConfig.contact.title[language]}</h2>
       <div className="container grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-32 gap-y-16">
         <div className="flex flex-col">
           <h3 
