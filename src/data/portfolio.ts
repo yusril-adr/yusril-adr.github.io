@@ -41,7 +41,7 @@ const portfolioConfig: PortfolioConfig = {
         name: 'color-clash',
         size: 1080,
       },
-      url: 'https://color-clash-proto.vercel.app',
+      url: 'https://colorclashsimulation.vercel.app',
       aria_label: {
         en: 'Visit the website',
         id: 'Kunjungi website',
